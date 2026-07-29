@@ -1,0 +1,7 @@
+{
+  "name": "SuperClicker",
+  "description": "Lightning-fast auto-accept assistant for ride-hailing drivers (Rapido, Auto, Taxi) with 30s commercial video player, voiceover studio, and live auto-click simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
